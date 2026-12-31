@@ -1,8 +1,8 @@
 # Championship Curling — Red vs Yellow
 
-[![Bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![Rank](https://make.fun/badge/rank/mayliongogogo-cpu/makefun-curling.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![Reward](https://make.fun/badge/reward/mayliongogogo-cpu/makefun-curling.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/mayliongogogo-cpu/makefun-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/mayliongogogo-cpu/makefun-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
 A complete top-down curling match in the browser: you throw the red stones
 against an AI yellow team over 4 ends, 8 stones per team per end.
